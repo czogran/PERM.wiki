@@ -4,4 +4,6 @@ WIKI
 ## [L2.2: Optyczny system pomiaru tętna](https://github.com/czogran/PERM/wiki/L2.2:-Optyczny-system-pomiaru-t%C4%99tna)
 
 ## [L3.1: Filtry z oknem sinc](https://github.com/czogran/PERM/wiki/L3.1:-Filtry-z-oknem-sinc)
+## [L3.1: Filtry rekurencyjne](https://github.com/czogran/PERM/wiki/L3.2:-Filtry-rekurencyjne)
+## [L3.1: Pomiar odległości](https://github.com/czogran/PERM/wiki/L3.3:-Wyznaczanie-odleg%C5%82o%C5%9Bci-do-przeszkody)
 
