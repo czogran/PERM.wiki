@@ -1,4 +1,7 @@
 # Zadanie 1 -  filtry z oknem sinc
+
+Badany przez nas sygnał miał częstotliwość próbkowania fs=44,1 kHz.
+
 ## Zarejestrowany sygnał
 ![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad1_sygnal.jpg)
 
