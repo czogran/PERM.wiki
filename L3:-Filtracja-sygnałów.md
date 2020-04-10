@@ -25,6 +25,9 @@ Badany przez nas sygnał miał częstotliwość próbkowania fs=44,1 kHz.
 
 
 # Zadanie 2 - filtry rekurencyjne
+
+Badany przez nas sygnał miał częstotliwość próbkowania fs=44,1 kHz.
+
 # Charakterystyka rekurencyjnego filtru LP
 ![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad2_LP.jpg)
 
