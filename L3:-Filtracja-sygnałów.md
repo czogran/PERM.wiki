@@ -45,6 +45,10 @@ Badany przez nas sygnał miał częstotliwość próbkowania fs=44,1 kHz.
 
 # Zadanie 3 - wyznaczanie odległości do przeszkody
 
+W celu wyznaczenie odległości do przeszkody wykorzystaliśmy filtr BP z zadania 1. Określiliśmy pasmo przenoszenia <35kHz, 45kHz> wokół interesującej nas częstotliwości 40 kHz.
+
+Przefiltrowaliśmy otrzymany sygnał filtrem BP i na wyjściu zaobserwowaliśmy 8 impulsów. Ustalenie czasu, po którym pojawił się pierwszy z impulsów (62,98 ms) pozwoliło nam na wyznaczenie odległości do przeszkody (10.8 m).
+
 # Sygnał zarejestrowany i sygnał przefiltrowany
 ![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad3_przefiltrowany.jpg)
 
