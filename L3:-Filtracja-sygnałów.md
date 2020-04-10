@@ -28,17 +28,28 @@ Badany przez nas sygnał miał częstotliwość próbkowania fs=44,1 kHz.
 
 Badany przez nas sygnał miał częstotliwość próbkowania fs=44,1 kHz.
 
-# Charakterystyka rekurencyjnego filtru LP
+## Charakterystyka rekurencyjnego filtru LP
 ![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad2_LP.jpg)
 
-# Charakterystyka rekurencyjnego filtru BP1
+## Charakterystyka rekurencyjnego filtru BP1
 ![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad2_BP1.jpg)
 
-# Charakterystyka rekurencyjnego filtru BP2
+## Charakterystyka rekurencyjnego filtru BP2
 ![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad2_BP2.jpg)
 
-# Charakterystyka rekurencyjnego filtru BP3
+## Charakterystyka rekurencyjnego filtru BP3
 ![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad2_BP3.jpg)
 
-# Charakterystyka rekurencyjnego filtru HP
+## Charakterystyka rekurencyjnego filtru HP
 ![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad2_HP.jpg)
+
+# Zadanie 3 - wyznaczanie odległości do przeszkody
+
+# Sygnał zarejestrowany i sygnał przefiltrowany
+![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad3_przefiltrowany.jpg)
+
+# Spektrogram sygnału zarejestrowanego
+![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad3_nieprzefiltrowany.jpg)
+
+# Spektrogram sygnału przefiltrowanego
+![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad3_spektrogram.jpg)
