@@ -19,3 +19,20 @@
 
 ## Spektrogram sygnału przefiltrowanego filtrem HP (>7.5 kHz)
 ![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad1_HP.jpg)
+
+
+# Zadanie 2 - filtry rekurencyjne
+# Charakterystyka rekurencyjnego filtru LP
+![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad2_LP.jpg)
+
+# Charakterystyka rekurencyjnego filtru BP1
+![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad2_BP1.jpg)
+
+# Charakterystyka rekurencyjnego filtru BP2
+![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad2_BP2.jpg)
+
+# Charakterystyka rekurencyjnego filtru BP3
+![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad2_BP3.jpg)
+
+# Charakterystyka rekurencyjnego filtru HP
+![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad2_HP.jpg)
