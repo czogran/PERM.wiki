@@ -49,7 +49,7 @@ Badany przez nas sygnał miał częstotliwość próbkowania fs=44,1 kHz.
 ![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad3_przefiltrowany.jpg)
 
 # Spektrogram sygnału zarejestrowanego
-![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad3_nieprzefiltrowany.jpg)
+![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad3_niefiltrowany.jpg)
 
 # Spektrogram sygnału przefiltrowanego
 ![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad3_spektrogram.jpg)
