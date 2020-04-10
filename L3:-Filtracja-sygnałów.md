@@ -49,11 +49,11 @@ W celu wyznaczenie odległości do przeszkody wykorzystaliśmy filtr BP z zadani
 
 Przefiltrowaliśmy otrzymany sygnał filtrem BP i na wyjściu zaobserwowaliśmy 8 impulsów. Ustalenie czasu, po którym pojawił się pierwszy z impulsów (62,98 ms) pozwoliło nam na wyznaczenie odległości do przeszkody (10.8 m).
 
-# Sygnał zarejestrowany i sygnał przefiltrowany
+## Sygnał zarejestrowany i sygnał przefiltrowany
 ![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad3_przefiltrowany.jpg)
 
-# Spektrogram sygnału zarejestrowanego
+## Spektrogram sygnału zarejestrowanego
 ![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad3_niefiltrowany.jpg)
 
-# Spektrogram sygnału przefiltrowanego
+## Spektrogram sygnału przefiltrowanego
 ![](https://github.com/czogran/PERM/blob/master/PROJECT2/rysunki/zad3_spektrogram.jpg)
