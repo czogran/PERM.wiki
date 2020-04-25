@@ -7,3 +7,6 @@ WIKI
  [L3.2: Filtry rekurencyjne](https://github.com/czogran/PERM/wiki/L3.2:-Filtry-rekurencyjne)  
  [L3.3: Pomiar odległości](https://github.com/czogran/PERM/wiki/L3.3:-Wyznaczanie-odleg%C5%82o%C5%9Bci-do-przeszkody)  
 
+## LAB4
+ [L4.1: Kalibracja kamery]()
+
