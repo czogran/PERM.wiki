@@ -8,5 +8,5 @@ WIKI
  [L3.3: Pomiar odległości](https://github.com/czogran/PERM/wiki/L3.3:-Wyznaczanie-odleg%C5%82o%C5%9Bci-do-przeszkody)  
 
 ## LAB4
- [L4.1: Kalibracja kamery]()
+ [L4.1: Kalibracja kamery](https://github.com/czogran/PERM/wiki/4.1:-Kalibracja-Kamery)
 
