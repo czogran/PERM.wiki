@@ -12,4 +12,5 @@ WIKI
  [L4.1: Geometria kamery](https://github.com/czogran/PERM/wiki/L4.2:-Geometria-kamery)
 
 ## LAB5
-
+ [L5.1: Ćwiczenie wprowadzające](https://github.com/czogran/PERM/wiki/L5.1: Ćwiczenie wprowadzające)  
+ [L5.2: Wykrywanie przeszkód](https://github.com/czogran/PERM/wiki/L5.2: Wykrywanie przeszkód)
