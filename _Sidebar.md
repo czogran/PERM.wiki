@@ -17,4 +17,4 @@ WIKI
 
 ## LAB6
  [L6.1: Segmentacja](https://github.com/czogran/PERM/wiki/L6.1:-Segmentacja)  
- [L6.2: Analiza regionów](https://github.com/czogran/PERM/wiki/L6.2:-Analiza regionów)  
+ [L6.2: Analiza regionów](https://github.com/czogran/PERM/wiki/L6.2:-Analiza-regionów)  
