@@ -14,3 +14,7 @@ WIKI
 ## LAB5
  [L5.1: Ćwiczenie wprowadzające](https://github.com/czogran/PERM/wiki/L5.1:-Ćwiczenie-wprowadzające)  
  [L5.2: Wykrywanie przeszkód](https://github.com/czogran/PERM/wiki/L5.2:-Wykrywanie-przeszkód)
+
+## LAB6
+ [L6.1: Segmentacja](https://github.com/czogran/PERM/wiki/L6.1:-Segmentacja)  
+ [L6.2: Analiza regionów](https://github.com/czogran/PERM/wiki/L6.2:-Analiza regionów)  
