@@ -20,3 +20,4 @@ WIKI
  [L6.2: Analiza regionów](https://github.com/czogran/PERM/wiki/L6.2:-Analiza-regionów)  
 
 ## LAB7
+  [L7: Klasyfikacja wzorców](https://github.com/czogran/PERM/wiki/LAB7:-Klasyfikacja-wzorc%C3%B3w)
