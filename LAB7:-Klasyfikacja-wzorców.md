@@ -10,3 +10,7 @@ W następnym kroku został wycięty przykład dla każdego ze znaków i wyznaczo
 
 ## Podanie na klasyfikator
 Po pozyskaniu cech HOG, zostały one podane na klasyfikator. A wartości przewidywane rezultaty były testowane za pomocą funkcji **predict**
+
+## WYNIKI
+Finalnie nie udało się idealnie rozróżniać obrazków, nie zawsze zostały obrazki dobrze zaklasyfikowane. Pierwsze znaki na poniższym obrazku to dane uczące, reszta to dane testowe. Widać że czysto wysegmentowane liczby, sa generalnie klasyfikowane poprawnie. Gdy pojawiają się szumy, zniekształcenia, wyniki często są mylne.
+![](https://github.com/czogran/PERM/blob/master/PROJECT6/result.png)
